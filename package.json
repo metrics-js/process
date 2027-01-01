@@ -38,10 +38,10 @@
 	"devDependencies": {
 		"@metrics/semantic-release-config": "1.0.0",
 		"eslint": "9.39.5",
-		"eslint-config-prettier": "10.1.8",
+		"eslint-config-prettier": "10.3.0",
 		"eslint-plugin-prettier": "5.5.7",
 		"globals": "16.5.0",
-		"prettier": "3.9.10",
+		"prettier": "3.10.3",
 		"semantic-release": "25.0.9",
 		"tap": "21.8.2"
 	}
